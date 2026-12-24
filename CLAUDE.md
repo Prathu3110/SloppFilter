@@ -31,9 +31,15 @@ The first version (`../Projects_/sloppfilter`) failed because every phase was sc
 - Bursts of lookups get a temporary 403. That is `unknown`, so the Short plays. Keep look-ahead small.
 - The YouTube Data API is not used for detection.
 
-## Instagram: nothing measured yet
+## Instagram: what we measured (2026-12-24, signed out, public Reels)
 
-Do not assume the YouTube findings carry over. Reels mostly need a login, so check with the user's own signed-in browser. Open questions: where the "AI info" label sits in the web page's data, whether it separates fully AI-made from AI-edited, and how to move to the next Reel.
+- Each video object in the page's embedded JSON has `code` and `ai_label_info`. `null` means no label. A non-empty `attribution_label_text` (such as "AI content") is the label shown on screen. It agreed with the screen on 75 of 75 Reels (32 labelled, 43 not).
+- The text is translated (Hindi and Tamil checked). Test for non-empty, never for the words.
+- `attribution_label_text: ""` showed no label on screen (1 Reel). It may mean AI-edited; unproven, so it plays.
+- Parse the JSON and match on the object's own `code`. Text matching failed on 19 of 75, mostly where the label sat far from the code.
+- A `fetch()` of the Reel page from inside instagram.com returns a page without the field, so there is no lookup by ID as on YouTube. The extension must read data the page already loads.
+- Not checked: the signed-in Reels feed. `/reels/` and hashtags need a login. Run `scripts/instagram-check.js` there.
+- Known virtual accounts often carry no label (`lilmiquela`, most of `imma.gram`), so the block list matters more here.
 
 ## Steps
 
@@ -47,7 +53,7 @@ Do not assume the YouTube findings carry over. Reels mostly need a login, so che
 8. **Checked channel/account list** for unlabelled slop. List one only if at least 3 of 15 sampled videos are clearly AI and none show a real creator. Keep evidence, accept appeals, stay within official API quotas. Pass: at most 1% of human videos skipped on a 1,000-video set.
 9. **Optional:** a frame model that blurs and asks, and never skips on its own.
 
-**Current step: 2.** Step 1 passed on 2026-12-24: live test (53 of 53 labelled skipped, 0 of 22 unlabelled skipped) and confirmed by the user in their own Chrome.
+**Current step: 2.** Step 1 passed on 2026-12-24 (live test, and the user's own Chrome). Step 2 meets its 58 of 60 bar signed out; still to do: run the check in the user's signed-in Reels feed.
 
 ## Commands
 
