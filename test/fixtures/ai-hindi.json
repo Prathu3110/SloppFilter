@@ -1,0 +1,74 @@
+{
+ "status": "REEL_ITEM_WATCH_STATUS_SUCCEEDED",
+ "engagementPanels": [
+  {
+   "engagementPanelSectionListRenderer": {
+    "content": {}
+   }
+  },
+  {
+   "engagementPanelSectionListRenderer": {
+    "content": {
+     "structuredDescriptionContentRenderer": {
+      "items": [
+       {
+        "videoDescriptionHeaderRenderer": {}
+       },
+       {
+        "expandableVideoDescriptionBodyRenderer": {}
+       },
+       {
+        "howThisWasMadeSectionViewModel": {
+         "sectionTitle": {
+          "content": "यह कैसे बनाया गया"
+         },
+         "bodyText": {
+          "content": "ऑडियो या विज़ुअल, ओरिजनल कॉन्टेंट में बदलाव करके बनाए गए हैं या इन्हें एआई से जनरेट किया गया है. ज़्यादा जानें",
+          "commandRuns": [
+           {
+            "startIndex": 97,
+            "length": 12,
+            "onTap": {
+             "innertubeCommand": {
+              "commandMetadata": {
+               "webCommandMetadata": {
+                "url": "//support.google.com/youtube/answer/15447836?hl=hi",
+                "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                "rootVe": 83769
+               }
+              },
+              "urlEndpoint": {
+               "url": "//support.google.com/youtube/answer/15447836?hl=hi",
+               "target": "TARGET_NEW_WINDOW"
+              }
+             }
+            }
+           }
+          ],
+          "styleRuns": [
+           {
+            "startIndex": 97,
+            "length": 12,
+            "fontColor": 4278607828
+           }
+          ]
+         },
+         "bodyHeader": {
+          "content": "एआई की मदद से बनाया गया"
+         },
+         "attributionText": {},
+         "shouldRemoveBottomPadding": false
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "engagementPanelSectionListRenderer": {
+    "content": {}
+   }
+  }
+ ]
+}

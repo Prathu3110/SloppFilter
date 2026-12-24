@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "SloppFilter",
+  "version": "0.1.0",
+  "description": "Skips YouTube Shorts that YouTube itself labels as made with AI.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["label.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "sloppfilter",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "test:live": "node scripts/live.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
