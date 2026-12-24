@@ -47,7 +47,7 @@ Do not assume the YouTube findings carry over. Reels mostly need a login, so che
 8. **Checked channel/account list** for unlabelled slop. List one only if at least 3 of 15 sampled videos are clearly AI and none show a real creator. Keep evidence, accept appeals, stay within official API quotas. Pass: at most 1% of human videos skipped on a 1,000-video set.
 9. **Optional:** a frame model that blurs and asks, and never skips on its own.
 
-**Current step: 1.** The live test passes signed out in Chromium (2026-12-24: 53 of 53 labelled skipped, 0 of 22 unlabelled skipped). Still to do: confirm in the user's own signed-in browser.
+**Current step: 2.** Step 1 passed on 2026-12-24: live test (53 of 53 labelled skipped, 0 of 22 unlabelled skipped) and confirmed by the user in their own Chrome.
 
 ## Commands
 
